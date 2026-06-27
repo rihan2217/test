@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Test Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <div id="homePage">
+
+        <h1>👋 Hello My Student ❤️</h1>
+
+        <p class="welcome">
+            I hope you're doing amazing today!
+        </p>
+
+        <p>
+            All the very best for your test.
+        </p>
+
+        <p>
+            Don't panic.
+            Don't overthink.
+            Just do your best.
+        </p>
+
+        <h2>Hehehe 😄</h2>
+
+        <div class="tests">
+
+            <div class="test-card" onclick="openTest('excel')">
+
+                📊 Excel Basics Test
+
+            </div>
+
+            <!-- Future Tests -->
+
+            <div class="test-card disabled">
+                🗄 SQL Test
+                <span>Coming Soon</span>
+            </div>
+
+            <div class="test-card disabled">
+                🐍 Python Test
+                <span>Coming Soon</span>
+            </div>
+
+            <div class="test-card disabled">
+                📈 Power BI Test
+                <span>Coming Soon</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="testPage" class="hidden">
+
+        <h1 id="testTitle"></h1>
+
+        <form id="testForm">
+
+            <div id="questionsContainer"></div>
+
+            <button type="submit" class="submitBtn">
+                Submit Test
+            </button>
+
+        </form>
+
+    </div>
+
+    <div id="submittedPage" class="hidden">
+
+        <h1>🎉 Submitted Successfully</h1>
+
+        <p>
+
+            Your answers have been saved.
+
+        </p>
+
+        <p>
+
+            Wait for your cute sir 🥰
+
+        </p>
+
+        <p>
+
+            He will check your answers and give you your marks later.
+
+        </p>
+
+        <h2>Good Luck ❤️</h2>
+
+    </div>
+
+</div>
+
+<script src="tests.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
